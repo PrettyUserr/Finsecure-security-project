@@ -66,6 +66,5 @@
 
 > FinSecure processes financial transactions and stores highly sensitive customer data. A breach affecting any of these three categories could result in financial loss, regulatory penalties, reputational damage, and service disruption.
 
----
 *Documented by: Ibukun Priscilla Olaniyan | Cloud Security Engineer, FinSecure Simulation*
 *Day 2 of 30*
